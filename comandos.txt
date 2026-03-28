@@ -1,0 +1,44 @@
+
+====== Instalaciones
+
+    * Validaciones de los dtos
+        pnpm add class-validator class-transformer
+
+    * Para tomar las variables de entorno
+        pnpm add dotenv
+
+    * Validaciones de las variables de entorno
+        pnpm add joi
+
+
+
+
+====== Prisma / Atencion prisma 7 tiene problemas asi que bajamos a prisma 6
+
+    * Instalamos prisma / Prisma CLI (dev dependency)
+        pnpm add -D prisma@6
+
+    * Lo inicializamos
+        pnpm prisma init
+
+    * Cremos el schema como querramos
+
+    * Ejecutamos la migracion
+        pnpm prisma migrate dev --name init
+
+    * Instalacion prisma client
+        pnpm add @prisma/client@6
+
+    ** Expandimos nuestro servicio que vamos a usar con prisma con 'extends PrismaClient implements OnModuleInit'
+
+
+======== Microservicios
+
+    pnpm add --save @nestjs/microservices
+
+
+============== Nats =================
+
+    - Instalamos
+        pnpm i --save nats
+
